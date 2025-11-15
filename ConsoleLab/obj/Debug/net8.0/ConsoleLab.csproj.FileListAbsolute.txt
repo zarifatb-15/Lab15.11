@@ -1,0 +1,14 @@
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.AssemblyInfoInputs.cache
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.AssemblyInfo.cs
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.csproj.CoreCompileInputs.cache
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\bin\Debug\net8.0\ConsoleLab.exe
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\bin\Debug\net8.0\ConsoleLab.deps.json
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\bin\Debug\net8.0\ConsoleLab.runtimeconfig.json
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\bin\Debug\net8.0\ConsoleLab.dll
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\bin\Debug\net8.0\ConsoleLab.pdb
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.dll
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\refint\ConsoleLab.dll
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.pdb
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ConsoleLab.genruntimeconfig.cache
+C:\Users\zarifatb\source\repos\ConsoleApp.Lab\ConsoleLab\obj\Debug\net8.0\ref\ConsoleLab.dll

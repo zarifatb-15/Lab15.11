@@ -1,0 +1,28 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleLab
+{
+    public class Triangle : IShape
+    {
+        public double len {  get; set; }
+        public double height { get; set; }
+        public Triangle(double len, double height)
+        {
+            len = len;
+            height = height;
+        }
+
+        public double GetArea()
+        {
+            return height * len * (1 / 2);
+        }
+        public double GetPerimetr()
+        {
+            return len *3;
+        }
+    }
+}
